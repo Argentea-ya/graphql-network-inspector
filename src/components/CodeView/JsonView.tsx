@@ -24,8 +24,11 @@ export const JsonView = (props: IJsonViewProps) => {
         src={props.src}
         theme={isDarkTheme ? 'tomorrow' : 'rjv-default'}
         style={{
-          fontFamily:
-            'Monaco, Menlo, Consolas, "Droid Sans Mono", "Inconsolata", "Courier New", monospace',
+          fontFamily: 'var(--code-font-family)',
+          fontSize: '1.4rem',
+          lineHeight: 1.6,
+          WebkitFontSmoothing: 'auto',
+          WebkitTextStroke: '0.2px currentColor',
         }}
         enableClipboard={false}
         displayDataTypes={false}

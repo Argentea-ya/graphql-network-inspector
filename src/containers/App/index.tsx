@@ -15,7 +15,7 @@ export const App = () => {
       className={isDarkTheme ? "dark" : ""}
       data-color-scheme={isDarkTheme ? "dark" : "light"}
     >
-      <div className="bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-white">
+      <div className="bg-white dark:bg-gray-800 text-gray-900 dark:text-white">
         <ErrorBoundary>
           <ShareMessageProvider>
             <OperationFiltersProvider>
