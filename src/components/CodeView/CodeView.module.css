@@ -1,8 +1,9 @@
 .container {
-  font-size: 1.2rem;
-  line-height: 2.1rem;
-  font-family: Monaco, Menlo, Consolas, "Droid Sans Mono", "Inconsolata",
-    "Courier New", monospace;
+  font-size: 1.4rem;
+  line-height: 1.6;
+  font-family: var(--code-font-family);
+  -webkit-font-smoothing: auto;
+  -webkit-text-stroke: 0.2px currentColor;
 }
 
 .container span {
